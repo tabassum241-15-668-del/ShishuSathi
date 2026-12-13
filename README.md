@@ -41,7 +41,7 @@ The proposed system focuses on:
 
 ## Project Supervisor
 
-**Md. Asharf Uddaula**  
+**Mr. Md. Ashaf Uddaula**  
 Lecturer  
 Department of Computer Science and Engineering  
 Daffodil International University
